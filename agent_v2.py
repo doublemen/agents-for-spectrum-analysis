@@ -26,7 +26,7 @@ ESA 和 GSB 可能发生什么变化？激发态寿命为什么可能延长？
 VSC 如何改变分子跃迁和激发态动力学？有哪些可能的物理机制？
 目前没有原始数据，只做机制分析并提出可检验的实验。"""
 MAX_ROUNDS = 10          # 含第一轮
-MAX_AGENTS = 100          # 所有轮次合计
+MAX_AGENTS = 50          # 所有轮次合计
 MAX_PER_ROUND = 20
 CONCURRENCY = 10
 MAX_EXCHANGES = 3       # 每次运行最多 2 次定向请教或交接，设为 0 可关闭
